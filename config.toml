@@ -1,7 +1,7 @@
 baseURL = 'https://tellmesomething.uk/'
 languageCode = 'en-us'
-title = 'TMS'
-description = "Creative agency — websites, stories, film & brand identity."
+title = 'TMS — Creative Studio'
+description = "TMS is a creative studio shaping brands, digital experiences and stories through design, technology and production."
 
   [[menu.main]]
   name = "pulse frames™"
