@@ -45,11 +45,14 @@ Sizes:
 
         <article class="related-post">
 
-                  {{ with .Params.categories }}
-            <div class="related-post__meta">
-              {{ delimit . ", " }}
-            </div>
-          {{ end }}
+
+
+
+{{ with .Params.categories }}
+  <div class="blog-card__meta related-post__meta category-{{ index . 0 | urlize }}">
+    {{ index . 0 }}
+  </div>
+{{ end }}
 
                 <h3 class="related-post__title">
               <a href="{{ .RelPermalink }}">
