@@ -21,26 +21,24 @@ Scandinavian aesthetics continue to strongly influence the way we imagine the mo
 
 > "Scandinavia has never been more chic. From Nordic noir to hygge hype, Scandi is in."
 >
-> — Kayleigh Toyra (Designer)
+> — Kayleigh Toyra, Finnish-British designer
+
+
+Plenty of breathing room, a restrained colour palette, simple typography, and nothing unnecessary. 
+
+
+{{< img class="illustration illustration--medium" caption="Scandi Noir — a dark and atmospheric palette that has become a staple of Scandinavian design." src="images/nordic-noir.png" width="960" height="1280" >}}
+
+
+Want to create a Scandinavian-inspired design? Start not with what you can add, but with what you can remove.  When users arrive on a website, they are not bombarded with everything at once. Instead, they are given space to understand where to look and what to do next. 
+
+
+{{< img class="illustration illustration--large" caption="  Scandinavian design is often associated with exactly these qualities: simplicity, functionality, and an intentional use of empty space.   " src="images/nordic-site.png" width="676" height="449"   >}}
 
 
 
-Want to create a Scandinavian-inspired design? Start not with what you can add, but with what you can remove.
 
-Scandinavian design is often associated with exactly these qualities: simplicity, functionality, and an intentional use of empty space. Plenty of breathing room, a restrained colour palette, simple typography, and nothing unnecessary. 
-
-
-
-
-{{< img class="fixed-height-container width-80 center" caption="  Example of a Lockup Caption on a YouTube Video Cover   " src="images/nordic-noir.png" width="960" height="1280"   >}}
-
-
-
-It does not demand attention. When users arrive on a website, they are not bombarded with everything at once. Instead, they are given space to understand where to look and what to do next.And perhaps that is why Scandinavian design feels so at home on the internet.
-
-
-{{< img class="fixed-height-container width-80 center" caption="  Example of a Lockup Caption on a YouTube Video Cover   " src="images/nordic-site.png" width="676" height="449"   >}}
-
+ Scandinavian design feels so at home on the internet.It doesnt demand attention. 
 Spotify is a good example of how far this principle works. Its interface contains an enormous amount of information, yet its visual system prevents that information from turning into chaos.
 
 
@@ -68,7 +66,7 @@ It is a remarkably good description of British design.Eclecticism, eccentricity,
 
 
 
-{{< img class="fixed-height-container width-80 center" caption="  Example of a Lockup Caption on a YouTube Video Cover   " src="images/british_font.png" width="676" height="449"   >}}
+{{< img class="fixed-height-container width-80 center" caption="Johnston — a rebellious typeface that became an icon of London. " src="images/british_font.png" width="676" height="449"   >}}
 
  British websites so often allow themselves things that other styles try to eliminate: unexpected combinations of typefaces, strong typography, unusual compositions, and a sense of visual irony.  British design does not necessarily seek visual harmony. Sometimes, it is more interested in creating tension.And this helps explain why British design feels so at home in editorial work.
 
@@ -84,13 +82,13 @@ Japanese design can seem like the complete opposite of both Scandinavian restrai
 
 
 
-{{< img class="fixed-height-container width-80 center" caption="  Example of a Lockup Caption on a YouTube Video Cover   " src="images/japan-design.png" width="676" height="449"   >}}
+{{< img class="fixed-height-container width-80 center" caption="  Japanese website — every pixel has a job.   " src="images/japan-design.png" width="676" height="449"   >}}
 
 
 Instead of treating decoration as something unnecessary, Japanese design can use detail to establish rhythm, atmosphere, and meaning.
 
 
-{{< img class="fixed-height-container width-80 center" caption="  Example of a Lockup Caption on a YouTube Video Cover   " src="images/japan-street.jpg" width="676" height="449"   >}}
+{{< img class="fixed-height-container width-80 center" caption=" Japanese streets: the real-life version of a Japanese website.   " src="images/japan-street.jpg" width="676" height="449"   >}}
 
  This is also why Japanese design can work so well for technology and editorial projects. Instead of hiding information, Japanese design can make a feature of it and  finding structure within complexity.
 
