@@ -24,26 +24,23 @@ Scandinavian aesthetics continue to strongly influence the way we imagine the mo
 > — Kayleigh Toyra, Finnish-British designer
 
 
-Plenty of breathing room, a restrained colour palette, simple typography, and nothing unnecessary. 
+Plenty of breathing room, a restrained colour palette, simple typography, and nothing that doesn’t need to be there.
 
 
-{{< img class="illustration illustration--medium" caption="Scandi Noir — a dark and atmospheric palette that has become a staple of Scandinavian design." src="images/nordic-noir.png" width="960" height="1280" >}}
+{{< img class="illustration illustration--large" caption="Scandi Noir — a dark and atmospheric palette that has become a staple of Scandinavian design." src="images/nordic-noir.png" width="1536" height="1024" >}}
 
 
-Want to create a Scandinavian-inspired design? Start not with what you can add, but with what you can remove.  When users arrive on a website, they are not bombarded with everything at once. Instead, they are given space to understand where to look and what to do next. 
+If you want to create a Scandinavian-inspired design, start by asking what you can remove rather than what you can add. When users land on a website, they shouldn’t be hit with everything at once. Instead, there should be enough space for them to understand where to look and what to do next.
 
 
-{{< img class="illustration illustration--large" caption="  Scandinavian design is often associated with exactly these qualities: simplicity, functionality, and an intentional use of empty space.   " src="images/nordic-site.png" width="676" height="449"   >}}
+{{< img class="illustration illustration--large" caption="Scandinavian design is often associated with exactly these qualities: simplicity, functionality, and an intentional use of empty space." src="images/nordic-site.png" width="676" height="449"   >}}
 
 
-
-
- Scandinavian design feels so at home on the internet.It doesnt demand attention. 
-Spotify is a good example of how far this principle works. Its interface contains an enormous amount of information, yet its visual system prevents that information from turning into chaos.
+Spotify is a good example of how Scandinavian design works in real life. Its interface contains a huge amount of information, but its visual system doesn’t demand attention. Instead, it stops all that information from turning into chaos.
 
 
 
-
+{{< img class="fixed-height-container width-80 center" caption=" Japanese streets: the real-life version of a Japanese website.  " src="images/sportify.png" width="624" height="257"   >}}
 
 
 
@@ -52,7 +49,7 @@ Spotify is a good example of how far this principle works. Its interface contain
 
 Where Scandinavian design tends to ask what can be removed, British design is often more willing to ask what can be combined. Old and new. Formal and irreverent. Elegant and deliberately awkward. 
 
-
+British design is often a mix of different things. It can be traditional and modern, serious and playful, elegant and a little strange.
 
 
 > “We have an incredible heritage of classical design, but because we are islanders, we are resourceful and constantly invent 
@@ -60,37 +57,40 @@ Where Scandinavian design tends to ask what can be removed, British design is of
 >
 > — Darren Clanford
 
+It’s a pretty good description of British design: eclectic, a bit eccentric, individual, and not afraid to be unpredictable.
+
+Newspapers, magazines, books, and publishing projects need both structure and personality. They need to be clear, but they also need to have their own voice.
+That’s probably why British design feels so at home when it comes to publishing.
 
 
-It is a remarkably good description of British design.Eclecticism, eccentricity, individuality, and a refusal to be predictable. 
+{{< img class="fixed-height-container width-80 center" caption=" Japanese streets: the real-life version of a Japanese website.  " src="images/guardian.png" width="624" height="289"   >}}
 
+British websites often use things that other styles might avoid: unexpected typefaces, bold typography, unusual layouts, and a bit of visual irony. Things don’t always have to match perfectly.
 
+British design doesn’t always try to make everything look perfectly balanced. Sometimes, it’s more interested in creating a bit of tension.
 
-{{< img class="fixed-height-container width-80 center" caption="Johnston — a rebellious typeface that became an icon of London. " src="images/british_font.png" width="676" height="449"   >}}
+{{< img class="fixed-height-container width-80 center" caption="Johnston is a good example. Created by British designer Edward Johnston for the London Underground, the typeface is simple and practical, but it also has a strong personality. It became an important part of London’s visual identity and is still used across the Underground today." src="images/british_font.png" width="676" height="449"   >}}
 
- British websites so often allow themselves things that other styles try to eliminate: unexpected combinations of typefaces, strong typography, unusual compositions, and a sense of visual irony.  British design does not necessarily seek visual harmony. Sometimes, it is more interested in creating tension.And this helps explain why British design feels so at home in editorial work.
-
-In editorial design, tension can be useful. It gives the reader a reason to stop.
-
-Newspapers, magazines, books, and publishing projects require both structure and individuality. They need to communicate clearly, but they also need a voice.
+ 
 
 
 ### The Japanese Style
 
-Japanese design can seem like the complete opposite of both Scandinavian restraint and British eccentricity.
- Where one style strives for visual calm and another embraces striking contrasts, Japanese design can embrace complexity, detail, and decoration.
+Japanese design can feel like the complete opposite of both Scandinavian restraint and British eccentricity. Where one style aims for visual calm and another embraces striking contrasts, Japanese design can embrace complexity, detail, and decoration.
+
+
 
 
 
 {{< img class="fixed-height-container width-80 center" caption="  Japanese website — every pixel has a job.   " src="images/japan-design.png" width="676" height="449"   >}}
 
 
-Instead of treating decoration as something unnecessary, Japanese design can use detail to establish rhythm, atmosphere, and meaning.
+Instead of treating decoration as something unnecessary, Japanese design can use detail to create rhythm, atmosphere, and meaning.
 
 
-{{< img class="fixed-height-container width-80 center" caption=" Japanese streets: the real-life version of a Japanese website.   " src="images/japan-street.jpg" width="676" height="449"   >}}
+{{< img class="fixed-height-container width-80 center" caption=" Japanese streets: the real-life version of a Japanese website.  " src="images/japan-street.jpg" width="676" height="449"   >}}
 
- This is also why Japanese design can work so well for technology and editorial projects. Instead of hiding information, Japanese design can make a feature of it and  finding structure within complexity.
+This is also why Japanese design can work so well for technology and editorial projects. Instead of hiding information, it can make a feature of it while finding structure within all that complexity.
 
 
 
